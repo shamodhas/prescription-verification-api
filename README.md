@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>⛓️ PVS — Backend API &amp; Smart Contract Orchestrator</h1>
+<h1>⛓️ Prescription Verification API &amp; Smart Contract Orchestrator</h1>
 
 <p>
   <img src="https://img.shields.io/badge/Service-Backend%20%26%20Blockchain-0369a1?style=for-the-badge" />
@@ -28,20 +28,20 @@
 
 | Component | Repository | Description |
 | :--- | :--- | :--- |
-| **Main Hub** | [`smart-healthcare-prescription-verification`](https://github.com/shamodhas/smart-healthcare-prescription-verification) | System architecture, overview &amp; documentation |
-| **AI Service** | [`pvs-ai-service`](https://github.com/shamodhas/pvs-ai-service) | TrOCR handwritten prescription OCR service |
-| **Frontend App** | [`pvs-frontend-app`](https://github.com/shamodhas/pvs-frontend-app) | Dispensary &amp; clinical web portal |
+| **Main Hub** | [`ai-smart-healthcare-prescription-verification`](https://github.com/shamodhas/ai-smart-healthcare-prescription-verification) | System architecture, overview &amp; documentation |
+| **AI Service** | [`prescription-ocr-ai-service`](https://github.com/shamodhas/prescription-ocr-ai-service) | TrOCR handwritten prescription OCR service |
+| **Frontend App** | [`prescription-verification-web`](https://github.com/shamodhas/prescription-verification-web) | Dispensary &amp; clinical web portal |
 
 ---
 
 ## ⚙️ Responsibilities & Directory Structure
 
-- **Verification Orchestration:** Receives prescription uploads from the clinical frontend and coordinates OCR extraction with `pvs-ai-service`.
+- **Verification Orchestration:** Receives prescription uploads from the clinical frontend and coordinates OCR extraction with `prescription-ocr-ai-service`.
 - **On-Chain Enforcement:** Validates doctor cryptographic signatures, dispense quotas, and prescription expiration states via smart contracts.
 - **Privacy-Preserving Audits:** Verifies prescription validity using Zero-Knowledge Proofs without exposing sensitive patient records.
 
 ```text
-pvs-backend-api/
+prescription-verification-api/
 ├── config/          # Environment, database & blockchain network configs
 ├── controllers/     # Request handlers for prescriptions, verification & audits
 ├── middleware/      # Authentication, validation & file upload middleware
